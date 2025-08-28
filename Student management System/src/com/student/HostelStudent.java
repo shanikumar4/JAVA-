@@ -1,0 +1,15 @@
+package com.student;
+
+public class HostelStudent extends RegularStudent{
+	String hostel_name;
+	int room_no;
+	public HostelStudent(String Name, String Department, int RollNo, int Age, int attendence_per, String class_room, String hostel_name, int room_no) {
+		super(Name, Department,RollNo, Age, attendence_per, class_room);
+		this.hostel_name = hostel_name;
+		this.room_no= room_no;
+	}
+	
+	public void payFee(){
+		System.out.println("the student " + name + " paid the tution fee +Library fee + lab fee +hostel fee");
+}
+}
